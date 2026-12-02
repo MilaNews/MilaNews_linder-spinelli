@@ -1,3 +1,4 @@
+/*cosas principales*/
 nav {
 
     background-color:#182339;
@@ -16,9 +17,22 @@ p{
     font-size:20px;
 }
 
+h1{
+    color:rgb(124, 220, 252);
+}
+
 h2{
     color:#FFD700;
     font-size: 20px ;
+}
+
+h4{
+    color:rgb(164, 184, 184);
+}
+
+.h2pag{
+    color:rgb(146, 236, 221);
+    font-size:30px;
 }
 
 nav a {
@@ -31,7 +45,7 @@ nav a {
 .head{
 
     background-color:#0a1c28;
-    height: 200px;
+    height: auto;
     width:100%;
     display:flex;
     justify-content:center;
@@ -53,6 +67,20 @@ img{
 
 }
 
+/*footer*/
+.foot{
+    background-color: #0a1c28;
+    display: flex;
+    align-items: center;
+    border-top-style:solid;
+    border-color: white;
+}
+
+.logo{
+    width:40%;
+    height: auto;
+}
+
 /*todas las noticias principales de la página principal*/
 .todonoti{
 
@@ -60,10 +88,13 @@ img{
     width:900px;
     display: flex;
     align-items: baseline;
+    flex-direction: column;
     padding: 2%;
 }
+
 .noticias{
     display:flex;
+    justify-content: space-between;
 }
 
 a{
@@ -71,10 +102,15 @@ a{
     text-decoration: none;
 }
 
+/*noticias de España y Colapinto*/
+.espacol{
+    display: flex;
+}
+
 /*noticia de España ganador del mundial*/
 .notiespa{
     height: auto;
-    width: 40%;
+    width: 50%;
     padding: 2%;
     display: flex;
     flex-direction: column;
@@ -84,20 +120,245 @@ a{
     border-color: #0a1c28;
 }
 
-/*noticias secundarias que aparecen al costado derecho de la pantalla*/
+/*noticia de Colapinto 2027*/
+.noticolapa{
+    height: auto;
+    width: 50%;
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-style: solid;
+    border-radius: 7%;
+    border-color: #0a1c28;
+}
+
+/*noticia de estreno de pelís y sobre caminito*/
+.pelicami{
+    display: flex;
+}
+/*noticia sobre los estrenos del 2027*/
+.notipeli{
+    height: auto;
+    width: 50%;
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-style: solid;
+    border-radius: 7%;
+    border-color: #0a1c28;
+}
+/*noticia sobre caminito*/
+.noticami{
+    height: auto;
+    width: 50%;
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-style: solid;
+    border-radius: 7%;
+    border-color: #0a1c28;
+}
+
+/*noticia sobre la economia navideña y la del año que viene*/
+.naviaño{
+    display: flex;
+}
+/*noticia sobre los estrenos del 2027*/
+.notinavi{
+    height: auto;
+    width: 50%;
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-style: solid;
+    border-radius: 7%;
+    border-color: #0a1c28;
+}
+/*noticia sobre la economía del año que viene*/
+.notiaño{
+    height: auto;
+    width: 50%;
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-style: solid;
+    border-radius: 7%;
+    border-color: #0a1c28;
+}
+
+/*noticias sobre la salida de gta vi y la llegada de tesla a la Argentina*/
+.gtatesla{
+    display: flex;
+}
+/*noticia sobre el estreno de gta*/
+.notigta{
+    height: auto;
+    width: 50%;
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-style: solid;
+    border-radius: 7%;
+    border-color: #0a1c28;
+}
+/*noticia sobre la llegada de tesla al país*/
+.notitesla{
+    height: auto;
+    width: 50%;
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-style: solid;
+    border-radius: 7%;
+    border-color: #0a1c28;
+}
+
+/*noticias sobre la guerra entre sovieticos y las elecciones 2027 en el pais*/
+.ucraele{
+    display: flex;
+}
+/*noticia sobre la guerra Rusia Ucrania*/
+.notiucrarus{
+    height: auto;
+    width: 50%;
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-style: solid;
+    border-radius: 7%;
+    border-color: #0a1c28;
+}
+/*noticia sobre las elecciones 2027*/
+.notiele{
+    height: auto;
+    width: 50%;
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-style: solid;
+    border-radius: 7%;
+    border-color: #0a1c28;
+}
+
+/*noticias secundarias que aparecen al costado derecho de la pantalla en la página principal*/
 .hilera{
 
-    height: 500px;
-    width:400px;
-    background-color:yellow;
-
+    height:auto;
+    width:380px;
+    background-color:#0a1c28;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.5%;
 }
+
+/*noticia de economia en la hilera*/
+.ecoh{
+    height:auto;
+    width:100%;
+    padding: 1.5%;
+    border-left-style:solid;
+    border-bottom-style:solid;
+    border-left-color: white;
+    border-bottom-color:white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*noticia de deporte en la hilera*/
+.deph{
+    height:auto;
+    width:100%;
+    padding: 1.5%;
+    padding-top:5%;
+    border-left-style:solid;
+    border-bottom-style:solid;
+    border-left-color: white;
+    border-bottom-color:white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*noticia de política en la hilera*/
+.polh{
+    height:auto;
+    width:100%;
+    padding: 1.5%;
+    padding-top:5%;
+    border-left-style:solid;
+    border-bottom-style:solid;
+    border-left-color: white;
+    border-bottom-color:white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*noticia de arte en la hilera*/
+.arth{
+    height:auto;
+    width:100%;
+    padding: 1.5%;
+    padding-top:5%;
+    border-left-style:solid;
+    border-bottom-style:solid;
+    border-left-color: white;
+    border-bottom-color:white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*noticia de tecnología en la hilera*/
+.tech{
+    height:auto;
+    width:100%;
+    padding: 1.5%;
+    padding-top:5%;
+    border-left-style:solid;
+    border-bottom-style:solid;
+    border-left-color: white;
+    border-bottom-color:white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*Página españa*/
+.espa{
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-bottom: 5%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*foto*/
+.espapag{
+    height: auto;
+    width:700px;
+}
+
 
 /*footer*/
 .foot{
     background-color: #0a1c28;
     display: flex;
     align-items: center;
+    
 }
 
 .logo{

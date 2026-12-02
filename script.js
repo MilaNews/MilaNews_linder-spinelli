@@ -86,3 +86,24 @@ function hacerSorteo() {
         document.getElementById("ganador").innerHTML = "Ganador: " + ganador;
     }
 }
+
+
+/*
+let buscar=[
+
+    { pag: "indexespa.html", numPag: 1 }
+    { pag: "indexcol.html", numPag: 2 }
+    { pag: "indexpeli.html", numPag: 3 }
+    { pag: "indexcami.html", numPag: 4 }
+
+]
+
+function elegidor (){
+        for(let i=0; i<buscar.length; i++){
+            Math.floor(Math.Random()* buscar.length);
+        }
+}
+
+let botonBuscar = document.getElementById("buscar");
+botonBuscar.addEventListener("click", elegidor);
+*/
